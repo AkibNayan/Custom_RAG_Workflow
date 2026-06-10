@@ -6,4 +6,3 @@ class State(TypedDict):
     rewritten_query: str
     documents: list[str]
     answer: str
-
